@@ -1,0 +1,4 @@
+1164ffe19a17449d2c722234cecaf2836b35a698fb8ffd42562d2663657dca0a  styletts2/ckpt/StyleTTS2-LibriTTS/Models/LibriTTS/epochs_2nd_00020.pth
+fedd55a1234b0c56e1e8b509c74edf3a5e2f27106a66038a4a946047a775bd6c  styletts2/repo/Utils/ASR/epoch_00080.pth
+54dc94364b97e18ac1dfa6287714ed121248cfaac4cfd39d061c6e0a089ef169  styletts2/repo/Utils/JDC/bst.t7
+0714ff85804db43e06b3b0ac5749bf90cf206257c6c5916e8a98c5933b4c21e0  styletts2/repo/Utils/PLBERT/step_1000000.t7

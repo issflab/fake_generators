@@ -1,0 +1,80 @@
+{
+ "n_real_per_speaker": 140,
+ "n_fake_per_speaker": 140,
+ "generators": [
+  "tortoise",
+  "cosyvoice2",
+  "metavoice",
+  "xtts",
+  "styletts2",
+  "f5tts",
+  "maskgct",
+  "fishspeech",
+  "ssrspeech",
+  "llasa",
+  "indextts2",
+  "voxcpm2",
+  "zonos",
+  "seedvc"
+ ],
+ "speakers": [
+  {
+   "speaker": "spk01",
+   "gender": "m",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=aezzS7cJP-o",
+     "setting": "interview"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=n29ZsD4C0HE",
+     "setting": "press briefing"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=i9dxJqwjJgA",
+     "setting": "tv interview"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=dQi3MX7ato8",
+     "setting": "interview (on location)"
+    }
+   ]
+  },
+  {
+   "speaker": "spk02",
+   "gender": "f",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=Z5t7EmrrGs4",
+     "setting": "outdoor rally speech"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=g9s7nKL0FrY",
+     "setting": "tv interview"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XpPzE1_kqTo",
+     "setting": "tv interview"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=U3Q4U31kGtA",
+     "setting": "tv interview"
+    }
+   ]
+  },
+  {
+   "speaker": "spk03",
+   "gender": "m",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=CMNgTm49mYU",
+     "setting": "speech (forum)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=m2aC8lAOQbg",
+     "setting": "sit-down interview"
+    }
+   ]
+  }
+ ]
+}

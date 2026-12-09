@@ -1,0 +1,19 @@
+{
+  "_comment": "Copy to speakers.json and fill in. 3 speakers, mixed gender, several videos each from different settings (interview, speech, podcast, phone, outdoor). 'diar_speaker' is optional: set it per video (e.g. 'SPEAKER_01') if the target is not the person who talks most in that video.",
+  "n_real_per_speaker": 140,
+  "n_fake_per_speaker": 140,
+  "generators": ["tortoise", "cosyvoice2", "metavoice", "xtts", "styletts2", "f5tts", "maskgct", "fishspeech",
+                 "ssrspeech", "llasa", "indextts2", "voxcpm2", "zonos", "seedvc"],
+  "speakers": [
+    {"speaker": "spk01", "gender": "f", "videos": [
+      {"url": "https://www.youtube.com/watch?v=VIDEO_ID_1", "setting": "interview"},
+      {"url": "https://www.youtube.com/watch?v=VIDEO_ID_2", "setting": "speech", "diar_speaker": "SPEAKER_00"}
+    ]},
+    {"speaker": "spk02", "gender": "m", "videos": [
+      {"url": "https://www.youtube.com/watch?v=VIDEO_ID_3", "setting": "podcast"}
+    ]},
+    {"speaker": "spk03", "gender": "f", "videos": [
+      {"url": "https://www.youtube.com/watch?v=VIDEO_ID_4", "setting": "outdoor"}
+    ]}
+  ]
+}

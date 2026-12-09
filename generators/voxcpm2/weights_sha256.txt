@@ -1,0 +1,2 @@
+94b5d51e107e0507d4acc976cfdadb64edd6fd06d1f751dadbf2fd1594274bf1  voxcpm2/ckpt/VoxCPM2/audiovae.pth
+f7f964cfa9da23653baec6e6f7750719977ad944ed9f95fe52fe3a620506891d  voxcpm2/ckpt/VoxCPM2/model.safetensors

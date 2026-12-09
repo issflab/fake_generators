@@ -1,0 +1,21 @@
+# environments, tools, downloaded code and weights (recreated by the install scripts)
+tools/
+.venv/
+hf_home/
+generators/*/repo/
+generators/*/ckpt/
+generators/*/models/
+generators/*/nltk_data/
+generators/*/reqs.txt
+__pycache__/
+# logs: install logs can contain a Hugging Face token
+*.log
+logs/
+# audio and large intermediates: shipped separately in the data tarball
+*.wav
+dataset/work/gen_raw/
+dataset/work/tmp/
+dataset/work/dl/
+# secrets
+.env
+token

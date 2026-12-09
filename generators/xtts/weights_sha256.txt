@@ -1,0 +1,4 @@
+b29bc227d410d4991e0a8c09b858f77415013eeb9fba9650258e96095557d97a  xtts/ckpt/XTTS-v2/dvae.pth
+1f69422a8a8f344c4fca2f0c6b8d41d2151d6615b7321e48e6bb15ae949b119c  xtts/ckpt/XTTS-v2/mel_stats.pth
+c7ea20001c6a0a841c77e252d8409f6a74fb423e79b3206a0771ba5989776187  xtts/ckpt/XTTS-v2/model.pth
+f0f6137c19a4eab0cbbe4c99b5babacf68b1746e50da90807708c10e645b943b  xtts/ckpt/XTTS-v2/speakers_xtts.pth

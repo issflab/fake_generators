@@ -1,0 +1,1394 @@
+{
+ "used_text": {
+  "spk01": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   8,
+   9,
+   10,
+   11,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   21,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   66,
+   69,
+   70,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   86,
+   87,
+   89,
+   90,
+   91,
+   92,
+   93,
+   95,
+   96,
+   97,
+   98,
+   99,
+   102,
+   103,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   112,
+   115,
+   118,
+   128,
+   133,
+   134,
+   135,
+   141,
+   143,
+   144,
+   149,
+   151,
+   154,
+   157,
+   162,
+   165,
+   167,
+   168,
+   169,
+   171,
+   172,
+   175,
+   177,
+   183,
+   186,
+   195,
+   206,
+   207,
+   209,
+   223,
+   231,
+   243,
+   245,
+   259,
+   263,
+   264,
+   269,
+   274,
+   290,
+   119
+  ],
+  "spk02": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   43,
+   45,
+   47,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   60,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   70,
+   71,
+   72,
+   74,
+   75,
+   76,
+   78,
+   80,
+   81,
+   83,
+   84,
+   85,
+   86,
+   88,
+   89,
+   91,
+   92,
+   93,
+   95,
+   96,
+   97,
+   98,
+   99,
+   101,
+   104,
+   105,
+   106,
+   107,
+   108,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   144,
+   145,
+   148,
+   149,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157,
+   159,
+   79
+  ],
+  "spk03": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   71,
+   72,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   81,
+   83,
+   84,
+   86,
+   87,
+   88,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   102,
+   104,
+   105,
+   106,
+   108,
+   109,
+   111,
+   112,
+   113,
+   114,
+   115,
+   118,
+   119,
+   120,
+   122,
+   126,
+   127,
+   128,
+   130,
+   131,
+   132,
+   134,
+   135,
+   137,
+   139,
+   142,
+   143,
+   144,
+   145,
+   147,
+   148,
+   151,
+   152,
+   180,
+   214,
+   215,
+   73
+  ]
+ },
+ "used_src": {
+  "spk03": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "spk01": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ]
+ },
+ "prompt_rr": {
+  "spk01": 26,
+  "spk02": 21,
+  "spk03": 29
+ },
+ "slots": [
+  {
+   "id": "pilot_tortoise_0",
+   "speaker": "spk01",
+   "generator": "tortoise",
+   "status": "done",
+   "content": {
+    "text_idx": 38
+   },
+   "prompt_idx": 3,
+   "seed_try": 1,
+   "attempt": 1,
+   "ref_text": "So we're very committed to this process. It's not going to be easy. You're asking me a complex question.",
+   "video_id": "i9dxJqwjJgA",
+   "why": "",
+   "want": [
+    22,
+    28
+   ],
+   "clip_id": "317262cabd67",
+   "duration": 7.39,
+   "wer": 0.105
+  },
+  {
+   "id": "pilot_tortoise_1",
+   "speaker": "spk02",
+   "generator": "tortoise",
+   "status": "done",
+   "content": {
+    "text_idx": 37
+   },
+   "prompt_idx": 2,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "I think that what we have to focus on is that in 60 days as of this interview, in less than two months.",
+   "video_id": "Z5t7EmrrGs4",
+   "clip_id": "caee400d31e0",
+   "duration": 6.65,
+   "wer": 0.0,
+   "why": ""
+  },
+  {
+   "id": "pilot_tortoise_2",
+   "speaker": "spk03",
+   "generator": "tortoise",
+   "status": "done",
+   "content": {
+    "text_idx": 24
+   },
+   "prompt_idx": 6,
+   "seed_try": 0,
+   "attempt": 6,
+   "ref_text": "I don't stay on superintelligence. No, but you said a big part. Automobiles. How about pharmaceutical?",
+   "video_id": "m2aC8lAOQbg",
+   "why": "",
+   "want": [
+    12,
+    18
+   ],
+   "clip_id": "cbe52e10adbc",
+   "duration": 8.35,
+   "wer": 0.0
+  },
+  {
+   "id": "pilot_cosyvoice2_0",
+   "speaker": "spk01",
+   "generator": "cosyvoice2",
+   "status": "done",
+   "content": {
+    "text_idx": 56
+   },
+   "prompt_idx": 5,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "All of those objectives are being met ahead on or ahead of schedule and and should be able to achieve in a matter of weeks.",
+   "video_id": "dQi3MX7ato8",
+   "clip_id": "9a54442df090",
+   "duration": 6.84,
+   "wer": 0.04,
+   "why": ""
+  },
+  {
+   "id": "pilot_cosyvoice2_1",
+   "speaker": "spk02",
+   "generator": "cosyvoice2",
+   "status": "done",
+   "content": {
+    "text_idx": 60
+   },
+   "prompt_idx": 4,
+   "seed_try": 1,
+   "attempt": 1,
+   "ref_text": "There's been a lot of focus on President Biden's potential exposure because of the First Lady's infection. I trust the American people.",
+   "video_id": "XpPzE1_kqTo",
+   "why": "",
+   "want": [
+    12,
+    18
+   ],
+   "clip_id": "325e89bbd527",
+   "duration": 8.32,
+   "wer": 0.045
+  },
+  {
+   "id": "pilot_cosyvoice2_2",
+   "speaker": "spk03",
+   "generator": "cosyvoice2",
+   "status": "done",
+   "content": {
+    "text_idx": 52
+   },
+   "prompt_idx": 8,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "But we've moved the car industry from Canada, from Mexico, from South Korea, from Japan, from Germany, from all over the world. It's all coming back.",
+   "video_id": "m2aC8lAOQbg",
+   "clip_id": "fabf758e9d11",
+   "duration": 9.95,
+   "wer": 0.038,
+   "why": ""
+  },
+  {
+   "id": "pilot_metavoice_0",
+   "speaker": "spk01",
+   "generator": "metavoice",
+   "status": "done",
+   "content": {
+    "text_idx": 76
+   },
+   "prompt_idx": 6,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "I don't think it's possible for Russia to even achieve whatever initial objectives they had at the beginning of this war.",
+   "video_id": "aezzS7cJP-o",
+   "clip_id": "421c7207e378",
+   "duration": 7.267,
+   "wer": 0.0,
+   "why": ""
+  },
+  {
+   "id": "pilot_metavoice_1",
+   "speaker": "spk02",
+   "generator": "metavoice",
+   "status": "done",
+   "content": {
+    "text_idx": 78
+   },
+   "prompt_idx": 5,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "I don't understand the question. You were dismissive of some of the Republican criticism of you and the president.",
+   "video_id": "g9s7nKL0FrY",
+   "clip_id": "2e239e9f6215",
+   "duration": 6.15,
+   "wer": 0.053,
+   "why": ""
+  },
+  {
+   "id": "pilot_metavoice_2",
+   "speaker": "spk03",
+   "generator": "metavoice",
+   "status": "done",
+   "content": {
+    "text_idx": 72
+   },
+   "prompt_idx": 9,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "What does the average American get out of AI? First, let me just tell you that when you say a big part, yes, it's a part.",
+   "video_id": "CMNgTm49mYU",
+   "clip_id": "1e3ff8c9712a",
+   "duration": 9.053,
+   "wer": 0.077,
+   "why": ""
+  },
+  {
+   "id": "pilot_xtts_0",
+   "speaker": "spk01",
+   "generator": "xtts",
+   "status": "done",
+   "content": {
+    "text_idx": 0
+   },
+   "prompt_idx": 0,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "Remember, this is a regime that has survived almost entirely on subsidies, first from the the Soviet Union, then from Hugo Chavez.",
+   "video_id": "n29ZsD4C0HE",
+   "clip_id": "e4bfb607966e",
+   "duration": 7.936,
+   "wer": 0.045,
+   "why": ""
+  },
+  {
+   "id": "pilot_xtts_1",
+   "speaker": "spk02",
+   "generator": "xtts",
+   "status": "done",
+   "content": {
+    "text_idx": 0
+   },
+   "prompt_idx": 0,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "are involved in the irregular migration that is impacting America, that we are coordinated around a response to hopefully stem that migration.",
+   "video_id": "XpPzE1_kqTo",
+   "clip_id": "1315df7d9db2",
+   "duration": 8.53,
+   "wer": 0.0,
+   "why": ""
+  },
+  {
+   "id": "pilot_xtts_2",
+   "speaker": "spk03",
+   "generator": "xtts",
+   "status": "done",
+   "content": {
+    "text_idx": 0
+   },
+   "prompt_idx": 0,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "oh we like john wayne By the way, their sons, Ethan and Patrick, his daughter, Marissa, and his grandson, Michael.",
+   "video_id": "m2aC8lAOQbg",
+   "clip_id": "a7ae58374583",
+   "duration": 7.37,
+   "wer": 0.0,
+   "why": ""
+  },
+  {
+   "id": "pilot_styletts2_0",
+   "speaker": "spk01",
+   "generator": "styletts2",
+   "status": "done",
+   "content": {
+    "text_idx": 6
+   },
+   "prompt_idx": 2,
+   "seed_try": 0,
+   "attempt": 3,
+   "ref_text": "people so the only blockade that's happened is the Cubans have decided I mean the And the Venezuelans have decided, we're not giving you free oil anymore.",
+   "video_id": "aezzS7cJP-o",
+   "why": "",
+   "want": [
+    22,
+    28
+   ],
+   "clip_id": "c83b2aa34636",
+   "duration": 9.213,
+   "wer": 0.0
+  },
+  {
+   "id": "pilot_styletts2_1",
+   "speaker": "spk02",
+   "generator": "styletts2",
+   "status": "done",
+   "content": {
+    "text_idx": 22
+   },
+   "prompt_idx": 1,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "I see it in Republicans who have never voted for a Democrat before, but have put the Constitution of the United States over party.",
+   "video_id": "g9s7nKL0FrY",
+   "clip_id": "c465cfe56470",
+   "duration": 8.2,
+   "wer": 0.0,
+   "why": ""
+  },
+  {
+   "id": "pilot_styletts2_2",
+   "speaker": "spk03",
+   "generator": "styletts2",
+   "status": "done",
+   "content": {
+    "text_idx": 16
+   },
+   "prompt_idx": 1,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "The USA is the hottest country anywhere in the world. Every leader of every country is saying it. In fact, even the G20.",
+   "video_id": "CMNgTm49mYU",
+   "clip_id": "3528d0bc5aae",
+   "duration": 8.8,
+   "wer": 0.0,
+   "why": ""
+  },
+  {
+   "id": "pilot_f5tts_0",
+   "speaker": "spk01",
+   "generator": "f5tts",
+   "status": "done",
+   "prompt_idx": 9,
+   "seed_try": 0,
+   "attempt": 1,
+   "ref_text": "In fact, Ukraine probably wouldn't have survived the early days of the war had it not been for American aid that came to them even before the war had started.",
+   "video_id": "dQi3MX7ato8",
+   "why": "",
+   "want": [
+    31,
+    37
+   ],
+   "tried": [
+    [
+     null,
+     3
+    ]
+   ],
+   "content": {
+    "text_idx": 61
+   },
+   "clip_id": "07bfe7793338",
+   "duration": 6.591,
+   "wer": 0.0
+  },
+  {
+   "id": "pilot_f5tts_1",
+   "speaker": "spk02",
+   "generator": "f5tts",
+   "status": "done",
+   "content": {
+    "text_idx": 18
+   },
+   "prompt_idx": 7,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "Speaking of Congress acting, some senators have suggested that Justice Gorsuch, Justice Kavanaugh misled them during the confirmation hearings on Roe v. Wade.",
+   "video_id": "U3Q4U31kGtA",
+   "clip_id": "303370e79468",
+   "duration": 8.098,
+   "wer": 0.0,
+   "why": ""
+  },
+  {
+   "id": "pilot_f5tts_2",
+   "speaker": "spk03",
+   "generator": "f5tts",
+   "status": "done",
+   "content": {
+    "text_idx": 1
+   },
+   "prompt_idx": 11,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "20 people come, 20 people go. Now everybody wants to be in the USA two weeks from Monday.",
+   "video_id": "CMNgTm49mYU",
+   "clip_id": "417e3dbc846b",
+   "duration": 6.37,
+   "wer": 0.0,
+   "why": ""
+  },
+  {
+   "id": "pilot_maskgct_0",
+   "speaker": "spk01",
+   "generator": "maskgct",
+   "status": "done",
+   "prompt_idx": 13,
+   "seed_try": 0,
+   "attempt": 1,
+   "ref_text": "Secretary, you've long been a leading voice on human rights in China, including religious persecution and forced organ harvesting. So President Trump prepares to meet Xi Jinping next week.",
+   "video_id": "dQi3MX7ato8",
+   "why": "",
+   "want": [
+    30,
+    36
+   ],
+   "tried": [
+    [
+     null,
+     3
+    ]
+   ],
+   "content": {
+    "text_idx": 183
+   },
+   "clip_id": "bf08651a78cd",
+   "duration": 8.22,
+   "wer": 0.0
+  },
+  {
+   "id": "pilot_maskgct_1",
+   "speaker": "spk02",
+   "generator": "maskgct",
+   "status": "done",
+   "content": {
+    "text_idx": 58
+   },
+   "prompt_idx": 10,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "I have thought about the fact that right now we have an election in less than two months.",
+   "video_id": "Z5t7EmrrGs4",
+   "clip_id": "d82eeca0c5a7",
+   "duration": 7.24,
+   "wer": 0.0,
+   "why": ""
+  },
+  {
+   "id": "pilot_maskgct_2",
+   "speaker": "spk03",
+   "generator": "maskgct",
+   "status": "done",
+   "content": {
+    "text_idx": 11
+   },
+   "prompt_idx": 14,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "Look, this is a war that should have never happened. If I were president, this war would have never happened.",
+   "video_id": "m2aC8lAOQbg",
+   "clip_id": "ee9d5b0c0a09",
+   "duration": 7.0,
+   "wer": 0.0,
+   "why": ""
+  },
+  {
+   "id": "pilot_fishspeech_0",
+   "speaker": "spk01",
+   "generator": "fishspeech",
+   "status": "done",
+   "prompt_idx": 21,
+   "seed_try": 0,
+   "attempt": 2,
+   "ref_text": "So it's, you know, you look at it, I mean, it's hard to ignore how fast and how big. So I don't think it's just limited to Taiwan.",
+   "video_id": "dQi3MX7ato8",
+   "why": "",
+   "want": [
+    42,
+    48
+   ],
+   "tried": [
+    [
+     null,
+     3
+    ],
+    [
+     null,
+     167
+    ]
+   ],
+   "content": {
+    "text_idx": 264
+   },
+   "clip_id": "3c91dfd44783",
+   "duration": 8.777,
+   "wer": 0.0
+  },
+  {
+   "id": "pilot_fishspeech_1",
+   "speaker": "spk02",
+   "generator": "fishspeech",
+   "status": "done",
+   "prompt_idx": 17,
+   "seed_try": 0,
+   "attempt": 4,
+   "ref_text": "They support the idea that we are upholding and fighting for the freedom of people to make decisions about their own body.",
+   "video_id": "g9s7nKL0FrY",
+   "why": "",
+   "want": [
+    20,
+    26
+   ],
+   "tried": [
+    [
+     null,
+     155
+    ],
+    [
+     null,
+     46
+    ]
+   ],
+   "content": {
+    "text_idx": 157
+   },
+   "clip_id": "81c52b10cca4",
+   "duration": 7.57,
+   "wer": 0.0
+  },
+  {
+   "id": "pilot_fishspeech_2",
+   "speaker": "spk03",
+   "generator": "fishspeech",
+   "status": "done",
+   "prompt_idx": 22,
+   "seed_try": 0,
+   "attempt": 5,
+   "ref_text": "We have a meeting. This show will air and the meeting will have taken place.",
+   "video_id": "m2aC8lAOQbg",
+   "why": "",
+   "want": [
+    11,
+    17
+   ],
+   "tried": [
+    [
+     null,
+     132
+    ],
+    [
+     null,
+     133
+    ],
+    [
+     null,
+     62
+    ]
+   ],
+   "content": {
+    "text_idx": 23
+   },
+   "clip_id": "7a73ca65e667",
+   "duration": 7.523,
+   "wer": 0.0
+  },
+  {
+   "id": "pilot_ssrspeech_0",
+   "speaker": "spk01",
+   "generator": "ssrspeech",
+   "status": "done",
+   "prompt_idx": 15,
+   "seed_try": 0,
+   "attempt": 1,
+   "ref_text": "and they don't enrich. rich. They import the enriched material. They could have that if that's what they wanted, but they're not acting like that's what they wanted.",
+   "video_id": "i9dxJqwjJgA",
+   "why": "",
+   "want": [
+    31,
+    37
+   ],
+   "tried": [
+    [
+     null,
+     3
+    ]
+   ],
+   "content": {
+    "text_idx": 45
+   },
+   "clip_id": "0e1a901e6d63",
+   "duration": 6.28,
+   "wer": 0.0
+  },
+  {
+   "id": "pilot_ssrspeech_1",
+   "speaker": "spk02",
+   "generator": "ssrspeech",
+   "status": "done",
+   "content": {
+    "text_idx": 119
+   },
+   "prompt_idx": 11,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "that is not who we are. That is not who we are. That is not who we are.",
+   "video_id": "U3Q4U31kGtA",
+   "clip_id": "4797d4d4011e",
+   "duration": 6.64,
+   "wer": 0.0,
+   "why": ""
+  },
+  {
+   "id": "pilot_ssrspeech_2",
+   "speaker": "spk03",
+   "generator": "ssrspeech",
+   "status": "done",
+   "prompt_idx": 16,
+   "seed_try": 0,
+   "attempt": 1,
+   "ref_text": "Not only will we not apologize for what the West has achieved, we will promote that heritage proudly. We won't brag about it, because what we've done is incredible.",
+   "video_id": "m2aC8lAOQbg",
+   "why": "",
+   "want": [
+    28,
+    34
+   ],
+   "tried": [
+    [
+     null,
+     44
+    ]
+   ],
+   "content": {
+    "text_idx": 56
+   },
+   "clip_id": "cd66704f54ec",
+   "duration": 9.64,
+   "wer": 0.034
+  },
+  {
+   "id": "pilot_llasa_0",
+   "speaker": "spk01",
+   "generator": "llasa",
+   "status": "done",
+   "content": {
+    "text_idx": 93
+   },
+   "prompt_idx": 7,
+   "seed_try": 1,
+   "attempt": 1,
+   "ref_text": "I think they have ambitions to ultimately be able to project power globally the way the U .S. does now.",
+   "video_id": "i9dxJqwjJgA",
+   "why": "",
+   "want": [
+    25,
+    31
+   ],
+   "clip_id": "1a1445030096",
+   "duration": 6.26,
+   "wer": 0.0
+  },
+  {
+   "id": "pilot_llasa_1",
+   "speaker": "spk02",
+   "generator": "llasa",
+   "status": "done",
+   "content": {
+    "text_idx": 96
+   },
+   "prompt_idx": 6,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "economy. Now our biggest challenge is to lower costs, costs that were rising even before the pandemic and that are still too high.",
+   "video_id": "Z5t7EmrrGs4",
+   "clip_id": "1c2cde8cd293",
+   "duration": 9.88,
+   "wer": 0.0,
+   "why": ""
+  },
+  {
+   "id": "pilot_llasa_2",
+   "speaker": "spk03",
+   "generator": "llasa",
+   "status": "done",
+   "content": {
+    "text_idx": 90
+   },
+   "prompt_idx": 10,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "There was a recent case where Starlink speeds were slowed down a lot, which made it harder for the Ukrainians to use it.",
+   "video_id": "m2aC8lAOQbg",
+   "clip_id": "486e64f887e6",
+   "duration": 8.36,
+   "wer": 0.0,
+   "why": ""
+  },
+  {
+   "id": "pilot_indextts2_0",
+   "speaker": "spk01",
+   "generator": "indextts2",
+   "status": "done",
+   "prompt_idx": 17,
+   "seed_try": 1,
+   "attempt": 2,
+   "ref_text": "So, thank you. All right. I have time for two more questions. All right. Right there in the pink. No, no, no. You right there. No, that lady.",
+   "video_id": "dQi3MX7ato8",
+   "why": "",
+   "want": [
+    40,
+    46
+   ],
+   "tried": [
+    [
+     null,
+     3
+    ]
+   ],
+   "content": {
+    "text_idx": 133
+   },
+   "clip_id": "73b2376ece19",
+   "duration": 6.327,
+   "wer": 0.036
+  },
+  {
+   "id": "pilot_indextts2_1",
+   "speaker": "spk02",
+   "generator": "indextts2",
+   "status": "done",
+   "prompt_idx": 13,
+   "seed_try": 0,
+   "attempt": 2,
+   "ref_text": "Donald Trump, on the other hand, has shown his contempt for our nation's heroes, calls calls them suckers and losers, called a four -star Marine general a, quote, low life.",
+   "video_id": "g9s7nKL0FrY",
+   "why": "",
+   "want": [
+    30,
+    36
+   ],
+   "tried": [
+    [
+     null,
+     132
+    ]
+   ],
+   "content": {
+    "text_idx": 15
+   },
+   "clip_id": "e4a004de53f7",
+   "duration": 9.543,
+   "wer": 0.033
+  },
+  {
+   "id": "pilot_indextts2_2",
+   "speaker": "spk03",
+   "generator": "indextts2",
+   "status": "done",
+   "content": {
+    "text_idx": 105
+   },
+   "prompt_idx": 17,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "Europe has money. Europe would have paid, but nobody asked. it to all work out with a free and independent Ukraine.",
+   "video_id": "CMNgTm49mYU",
+   "clip_id": "d4e553a804fa",
+   "duration": 6.641,
+   "wer": 0.0,
+   "why": ""
+  },
+  {
+   "id": "pilot_voxcpm2_0",
+   "speaker": "spk01",
+   "generator": "voxcpm2",
+   "status": "done",
+   "prompt_idx": 11,
+   "seed_try": 0,
+   "attempt": 1,
+   "ref_text": "I think what has to happen, irrespective, is the straits have to be reopened. Understand, once again, just to reiterate, what they have decided is there's this international waterway.",
+   "video_id": "i9dxJqwjJgA",
+   "why": "",
+   "want": [
+    46,
+    52
+   ],
+   "tried": [
+    [
+     null,
+     3
+    ]
+   ],
+   "content": {
+    "text_idx": 57
+   },
+   "clip_id": "edce9529457e",
+   "duration": 8.32,
+   "wer": 0.034
+  },
+  {
+   "id": "pilot_voxcpm2_1",
+   "speaker": "spk02",
+   "generator": "voxcpm2",
+   "status": "done",
+   "prompt_idx": 9,
+   "seed_try": 0,
+   "attempt": 3,
+   "ref_text": "Well, let's talk about what we've seen around the country, in particular, after I, together with Joe Biden, when we won and he became president and I became vice president.",
+   "video_id": "g9s7nKL0FrY",
+   "why": "",
+   "want": [
+    25,
+    31
+   ],
+   "tried": [
+    [
+     null,
+     58
+    ]
+   ],
+   "content": {
+    "text_idx": 8
+   },
+   "clip_id": "01a6b2f11b42",
+   "duration": 8.73,
+   "wer": 0.033
+  },
+  {
+   "id": "pilot_voxcpm2_2",
+   "speaker": "spk03",
+   "generator": "voxcpm2",
+   "status": "done",
+   "prompt_idx": 13,
+   "seed_try": 0,
+   "attempt": 1,
+   "ref_text": "them. Let's say you pass away, you're entering the next life, and all you have to do to enter paradise is feel love and forgiveness for James Comey, Nancy Pelosi.",
+   "video_id": "CMNgTm49mYU",
+   "why": "",
+   "want": [
+    30,
+    36
+   ],
+   "tried": [
+    [
+     null,
+     11
+    ]
+   ],
+   "content": {
+    "text_idx": 32
+   },
+   "clip_id": "c431c11e1ba4",
+   "duration": 9.12,
+   "wer": 0.033
+  },
+  {
+   "id": "pilot_zonos_0",
+   "speaker": "spk01",
+   "generator": "zonos",
+   "status": "done",
+   "prompt_idx": 25,
+   "seed_try": 0,
+   "attempt": 4,
+   "ref_text": "Yeah, but look, here's the way to think about Iran, and this is what I described at the very beginning of this. What was Iran's plan?",
+   "video_id": "dQi3MX7ato8",
+   "why": "",
+   "want": [
+    24,
+    30
+   ],
+   "tried": [
+    [
+     null,
+     3
+    ]
+   ],
+   "content": {
+    "text_idx": 119
+   },
+   "clip_id": "1ea722327915",
+   "duration": 7.57,
+   "wer": 0.0
+  },
+  {
+   "id": "pilot_zonos_1",
+   "speaker": "spk02",
+   "generator": "zonos",
+   "status": "done",
+   "prompt_idx": 20,
+   "seed_try": 0,
+   "attempt": 1,
+   "ref_text": "and assault weapons so let's just go right to that assault weapons assault weapons were specifically and intentionally designed to kill a lot of human beings quickly.",
+   "video_id": "XpPzE1_kqTo",
+   "why": "",
+   "content": {
+    "text_idx": 79
+   },
+   "clip_id": "d2dc206f7aa5",
+   "duration": 9.915,
+   "wer": 0.148
+  },
+  {
+   "id": "pilot_zonos_2",
+   "speaker": "spk03",
+   "generator": "zonos",
+   "status": "done",
+   "prompt_idx": 28,
+   "seed_try": 0,
+   "attempt": 6,
+   "ref_text": "she I bet she lost a very Republican state oh I'm a very liberal I wonder I won South South Carolina by the highest vote in history by far.",
+   "video_id": "m2aC8lAOQbg",
+   "why": "",
+   "want": [
+    24,
+    30
+   ],
+   "tried": [
+    [
+     null,
+     146
+    ],
+    [
+     null,
+     62
+    ],
+    [
+     null,
+     70
+    ]
+   ],
+   "content": {
+    "text_idx": 73
+   },
+   "clip_id": "b86788f78eed",
+   "duration": 9.242,
+   "wer": 0.138
+  },
+  {
+   "id": "pilot_seedvc_0",
+   "speaker": "spk01",
+   "generator": "seedvc",
+   "status": "done",
+   "content": {
+    "src_spk": "spk03",
+    "src_idx": 0
+   },
+   "prompt_idx": 4,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "devote almost no time to my net worth i don't care i make i have a lot of money and far more than i ever thought",
+   "video_id": "n29ZsD4C0HE",
+   "clip_id": "70729550e8b9",
+   "duration": 6.339,
+   "wer": 0.115,
+   "why": ""
+  },
+  {
+   "id": "pilot_seedvc_1",
+   "speaker": "spk02",
+   "generator": "seedvc",
+   "status": "done",
+   "content": {
+    "src_spk": "spk01",
+    "src_idx": 0
+   },
+   "prompt_idx": 3,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "this is how unacceptable it is that any country would fire and try to sink commercial vessels or put mines in the water both of these things are illegal",
+   "video_id": "U3Q4U31kGtA",
+   "clip_id": "f52fc1c02aaf",
+   "duration": 7.732,
+   "wer": 0.069,
+   "why": ""
+  },
+  {
+   "id": "pilot_seedvc_2",
+   "speaker": "spk03",
+   "generator": "seedvc",
+   "status": "done",
+   "content": {
+    "src_spk": "spk01",
+    "src_idx": 1
+   },
+   "prompt_idx": 7,
+   "seed_try": 0,
+   "attempt": 0,
+   "ref_text": "reasonable vision of the future, that would be good news for us, for them, for the entire world. But we also have to be prepared for the possibility, maybe even the probability, that that is not the",
+   "video_id": "CMNgTm49mYU",
+   "clip_id": "57260ff96142",
+   "duration": 9.718,
+   "wer": 0.027,
+   "why": ""
+  }
+ ]
+}

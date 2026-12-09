@@ -1,0 +1,2 @@
+670900fd14e6c458b95da6e9ed317cdb20dbaf7a1c02ac06a05475a9d32b6a38  f5tts/ckpt/F5TTS_v1_Base/model_1250000.safetensors
+97ec976ad1fd67a33ab2682d29c0ac7df85234fae875aefcc5fb215681a91b2a  f5tts/ckpt/vocos-mel-24khz/pytorch_model.bin

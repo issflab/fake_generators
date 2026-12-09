@@ -1,0 +1,2 @@
+01b81dbf753224a156c3fe139b88bf0b9a0f54b11bee864f95e66511c3ccd754  fishspeech/ckpt/fish-speech-1.5/firefly-gan-vq-fsq-8x1024-21hz-generator.pth
+918dc960372cc1b77bbafb14c48ef7a1634ecf75d4eb85b78607223b780d6001  fishspeech/ckpt/fish-speech-1.5/model.pth

@@ -1,0 +1,4202 @@
+[
+ {
+  "clip_id": "58c24f4f816c",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 8.64,
+  "start": 189.26999999999998,
+  "end": 197.91000000000003
+ },
+ {
+  "clip_id": "1f0e7ea6c338",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 8.4,
+  "start": 2915.79,
+  "end": 2924.19
+ },
+ {
+  "clip_id": "f9790ef71e98",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.11,
+  "start": 900.0,
+  "end": 907.1099999999999
+ },
+ {
+  "clip_id": "d16803c8d237",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 9.76,
+  "start": 21.25,
+  "end": 31.01
+ },
+ {
+  "clip_id": "6c9f8db82808",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 7.221,
+  "start": 549.5500000000001,
+  "end": 556.771
+ },
+ {
+  "clip_id": "b4e7d908b47c",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.98,
+  "start": 1825.41,
+  "end": 1833.3899999999999
+ },
+ {
+  "clip_id": "c60d597d84ee",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.85,
+  "start": 1296.52,
+  "end": 1304.37
+ },
+ {
+  "clip_id": "bc5d75c64fd0",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 7.64,
+  "start": 69.25,
+  "end": 76.89
+ },
+ {
+  "clip_id": "4c52b36816fd",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 7.0,
+  "start": 749.99,
+  "end": 756.99
+ },
+ {
+  "clip_id": "bf31fb4a29c7",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 8.5,
+  "start": 2220.91,
+  "end": 2229.4100000000003
+ },
+ {
+  "clip_id": "c97df52194b8",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 8.68,
+  "start": 542.11,
+  "end": 550.79
+ },
+ {
+  "clip_id": "e763950c7439",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 6.36,
+  "start": 55.57,
+  "end": 61.93
+ },
+ {
+  "clip_id": "30427376fcbf",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 6.56,
+  "start": 782.09,
+  "end": 788.65
+ },
+ {
+  "clip_id": "0aa109ded63b",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.04,
+  "start": 15.069999999999999,
+  "end": 22.11
+ },
+ {
+  "clip_id": "f9a1321bfefc",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.18,
+  "start": 18.49,
+  "end": 25.67
+ },
+ {
+  "clip_id": "52af6716cff8",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 6.22,
+  "start": 371.28999999999996,
+  "end": 377.51
+ },
+ {
+  "clip_id": "033e330cb8e0",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 7.028,
+  "start": 230.89,
+  "end": 237.918
+ },
+ {
+  "clip_id": "6c7692ed6e09",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 6.52,
+  "start": 790.99,
+  "end": 797.51
+ },
+ {
+  "clip_id": "f17ce18ebf3b",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 6.82,
+  "start": 740.1500000000001,
+  "end": 746.9699999999999
+ },
+ {
+  "clip_id": "0226f4e9de52",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 8.16,
+  "start": 13.19,
+  "end": 21.35
+ },
+ {
+  "clip_id": "6401f388e4fc",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 6.12,
+  "start": 604.25,
+  "end": 610.37
+ },
+ {
+  "clip_id": "b7dff60db28c",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.56,
+  "start": 30.669999999999998,
+  "end": 38.23
+ },
+ {
+  "clip_id": "290e2403de8a",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 6.4,
+  "start": 201.81,
+  "end": 208.21
+ },
+ {
+  "clip_id": "8c273cacb51b",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 8.62,
+  "start": 30.91,
+  "end": 39.529999999999994
+ },
+ {
+  "clip_id": "01cb4c018436",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 6.74,
+  "start": 205.69,
+  "end": 212.43
+ },
+ {
+  "clip_id": "0a73669121a6",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 8.5,
+  "start": 1839.6100000000001,
+  "end": 1848.11
+ },
+ {
+  "clip_id": "2562c8b3a248",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.32,
+  "start": 907.01,
+  "end": 914.3299999999999
+ },
+ {
+  "clip_id": "900e17918b86",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 6.54,
+  "start": 39.43,
+  "end": 45.97
+ },
+ {
+  "clip_id": "bced3e9a1934",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 9.26,
+  "start": 37.870000000000005,
+  "end": 47.129999999999995
+ },
+ {
+  "clip_id": "7786e9d67e6c",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.42,
+  "start": 1693.0900000000001,
+  "end": 1700.51
+ },
+ {
+  "clip_id": "7d211315c16e",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 9.5,
+  "start": 235.82999999999998,
+  "end": 245.33
+ },
+ {
+  "clip_id": "a2ce3a4220c4",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 9.44,
+  "start": 206.95,
+  "end": 216.39000000000001
+ },
+ {
+  "clip_id": "a4d09fd49d94",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 7.92,
+  "start": 244.08999999999997,
+  "end": 252.01000000000002
+ },
+ {
+  "clip_id": "24cd5521f99a",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.94,
+  "start": 245.73,
+  "end": 253.67000000000002
+ },
+ {
+  "clip_id": "7d50eb9295d6",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 6.324,
+  "start": 1085.026,
+  "end": 1091.35
+ },
+ {
+  "clip_id": "4aa056ac9bd6",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 6.76,
+  "start": 377.40999999999997,
+  "end": 384.17
+ },
+ {
+  "clip_id": "278b740a99c9",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 8.92,
+  "start": 540.57,
+  "end": 549.49
+ },
+ {
+  "clip_id": "06a2390cbda4",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 6.38,
+  "start": 599.6700000000001,
+  "end": 606.05
+ },
+ {
+  "clip_id": "cac357e3dda0",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.04,
+  "start": 974.33,
+  "end": 981.37
+ },
+ {
+  "clip_id": "b94814ea933d",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 7.48,
+  "start": 216.29,
+  "end": 223.77
+ },
+ {
+  "clip_id": "02a39352a798",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 6.66,
+  "start": 431.22999999999996,
+  "end": 437.89
+ },
+ {
+  "clip_id": "e49bee494ac3",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 6.42,
+  "start": 1833.29,
+  "end": 1839.71
+ },
+ {
+  "clip_id": "44448fcca0b5",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 6.4,
+  "start": 933.57,
+  "end": 939.9699999999999
+ },
+ {
+  "clip_id": "2c7e8a5468b9",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 8.74,
+  "start": 180.32999999999998,
+  "end": 189.07000000000002
+ },
+ {
+  "clip_id": "8d08148755e8",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 9.08,
+  "start": 47.03,
+  "end": 56.11
+ },
+ {
+  "clip_id": "a8bb13129683",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.36,
+  "start": 2590.45,
+  "end": 2597.8100000000004
+ },
+ {
+  "clip_id": "3dc8a7a679bc",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.732,
+  "start": 228.198,
+  "end": 235.93
+ },
+ {
+  "clip_id": "54960a2dccc5",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 9.66,
+  "start": 46.010000000000005,
+  "end": 55.669999999999995
+ },
+ {
+  "clip_id": "3372a1fcf696",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 7.98,
+  "start": 197.81,
+  "end": 205.79000000000002
+ },
+ {
+  "clip_id": "7b8642931454",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 9.74,
+  "start": 1665.89,
+  "end": 1675.6299999999999
+ },
+ {
+  "clip_id": "e1ad27d06568",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 6.898,
+  "start": 594.892,
+  "end": 601.79
+ },
+ {
+  "clip_id": "f0b119f46877",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 8.94,
+  "start": 390.67,
+  "end": 399.61
+ },
+ {
+  "clip_id": "f81f121d6648",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 8.0,
+  "start": 70.57000000000001,
+  "end": 78.57
+ },
+ {
+  "clip_id": "fd9bc5aa4042",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.24,
+  "start": 1307.8700000000001,
+  "end": 1315.11
+ },
+ {
+  "clip_id": "fa1cac54aabd",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.32,
+  "start": 1100.55,
+  "end": 1107.87
+ },
+ {
+  "clip_id": "385d20af7e5f",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 8.5,
+  "start": 188.97,
+  "end": 197.47
+ },
+ {
+  "clip_id": "9ac215b874bd",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 8.772,
+  "start": 734.718,
+  "end": 743.49
+ },
+ {
+  "clip_id": "3d6d971add68",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 9.76,
+  "start": 384.09,
+  "end": 393.85
+ },
+ {
+  "clip_id": "3cb554462067",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 8.89,
+  "start": 261.11,
+  "end": 270.0
+ },
+ {
+  "clip_id": "0c8f1c05c588",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 9.68,
+  "start": 197.36999999999998,
+  "end": 207.05
+ },
+ {
+  "clip_id": "f723ced5526a",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 7.78,
+  "start": 78.47,
+  "end": 86.25
+ },
+ {
+  "clip_id": "2fd4ca1c643d",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.803,
+  "start": 2779.107,
+  "end": 2786.9100000000003
+ },
+ {
+  "clip_id": "478a5dbcbdac",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.74,
+  "start": 194.17,
+  "end": 201.91000000000003
+ },
+ {
+  "clip_id": "672f0eff8fd8",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 7.04,
+  "start": 239.79,
+  "end": 246.83
+ },
+ {
+  "clip_id": "fc436b38bc62",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 7.6,
+  "start": 56.010000000000005,
+  "end": 63.61
+ },
+ {
+  "clip_id": "755b07f94b4a",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 6.56,
+  "start": 960.59,
+  "end": 967.15
+ },
+ {
+  "clip_id": "1423a629542b",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 8.3,
+  "start": 581.1700000000001,
+  "end": 589.4699999999999
+ },
+ {
+  "clip_id": "83ba04c62a1d",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 7.52,
+  "start": 61.830000000000005,
+  "end": 69.35
+ },
+ {
+  "clip_id": "b09e9abfcd69",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 8.26,
+  "start": 437.78999999999996,
+  "end": 446.05
+ },
+ {
+  "clip_id": "a9af72f6238e",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 9.32,
+  "start": 1503.43,
+  "end": 1512.75
+ },
+ {
+  "clip_id": "f567395606d9",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 8.98,
+  "start": 957.8100000000001,
+  "end": 966.79
+ },
+ {
+  "clip_id": "d64e193a0a7e",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 8.52,
+  "start": 231.36999999999998,
+  "end": 239.89000000000001
+ },
+ {
+  "clip_id": "fa8457ea7462",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 6.58,
+  "start": 400.43,
+  "end": 407.01
+ },
+ {
+  "clip_id": "d5f3a90fc699",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.98,
+  "start": 2012.8700000000001,
+  "end": 2020.85
+ },
+ {
+  "clip_id": "df2f32289dd6",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.851,
+  "start": 1154.399,
+  "end": 1162.25
+ },
+ {
+  "clip_id": "127724f1ecb0",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 6.7,
+  "start": 384.07,
+  "end": 390.77000000000004
+ },
+ {
+  "clip_id": "c9fa9eeb65af",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 7.96,
+  "start": 414.15,
+  "end": 422.11
+ },
+ {
+  "clip_id": "5cd50acbd79b",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 9.42,
+  "start": 2924.0899999999997,
+  "end": 2933.51
+ },
+ {
+  "clip_id": "9734b9a989c6",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 6.22,
+  "start": 939.87,
+  "end": 946.0899999999999
+ },
+ {
+  "clip_id": "f6033311634d",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 6.98,
+  "start": 407.39,
+  "end": 414.37
+ },
+ {
+  "clip_id": "8cf450d752a9",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 9.12,
+  "start": 251.91,
+  "end": 261.03000000000003
+ },
+ {
+  "clip_id": "b6e76e340040",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 6.4,
+  "start": 367.39,
+  "end": 373.79
+ },
+ {
+  "clip_id": "9ede90b0834d",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.8,
+  "start": 208.10999999999999,
+  "end": 215.91000000000003
+ },
+ {
+  "clip_id": "a0861b9e32e0",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 7.98,
+  "start": 399.51,
+  "end": 407.49
+ },
+ {
+  "clip_id": "2c171f52d709",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 9.3,
+  "start": 595.0500000000001,
+  "end": 604.3499999999999
+ },
+ {
+  "clip_id": "57f8786541f4",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 8.34,
+  "start": 2933.5099999999998,
+  "end": 2941.8500000000004
+ },
+ {
+  "clip_id": "0b3953f434dc",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.92,
+  "start": 1091.25,
+  "end": 1099.1699999999998
+ },
+ {
+  "clip_id": "57f2557a83de",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "i9dxJqwjJgA",
+  "generator": "",
+  "duration": 7.64,
+  "start": 223.67,
+  "end": 231.31
+ },
+ {
+  "clip_id": "27c95b8560bf",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 7.92,
+  "start": 392.61,
+  "end": 400.53000000000003
+ },
+ {
+  "clip_id": "3d6d8efc96b2",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 6.2,
+  "start": 2704.23,
+  "end": 2710.4300000000003
+ },
+ {
+  "clip_id": "e54f9eadabf0",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 8.22,
+  "start": 616.6700000000001,
+  "end": 624.89
+ },
+ {
+  "clip_id": "fbdeeb7b675f",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 7.24,
+  "start": 765.83,
+  "end": 773.0699999999999
+ },
+ {
+  "clip_id": "3ec432c6e8b7",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 8.16,
+  "start": 2229.31,
+  "end": 2237.4700000000003
+ },
+ {
+  "clip_id": "f5d986defc05",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.54,
+  "start": 766.95,
+  "end": 774.49
+ },
+ {
+  "clip_id": "91e6c4a0a799",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 8.74,
+  "start": 383.96999999999997,
+  "end": 392.71000000000004
+ },
+ {
+  "clip_id": "2bb8df036e7d",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.04,
+  "start": 78.91,
+  "end": 85.95
+ },
+ {
+  "clip_id": "188b37aa9a8b",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 6.96,
+  "start": 566.07,
+  "end": 573.03
+ },
+ {
+  "clip_id": "2fabd923fc73",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 6.7,
+  "start": 743.3900000000001,
+  "end": 750.0899999999999
+ },
+ {
+  "clip_id": "90712503b86c",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.26,
+  "start": 402.53,
+  "end": 409.79
+ },
+ {
+  "clip_id": "87b4712c5241",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 8.52,
+  "start": 557.6500000000001,
+  "end": 566.17
+ },
+ {
+  "clip_id": "8afa68e2c3d8",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 7.34,
+  "start": 406.90999999999997,
+  "end": 414.25
+ },
+ {
+  "clip_id": "e6475dc3aa80",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 8.32,
+  "start": 375.87,
+  "end": 384.19
+ },
+ {
+  "clip_id": "d69f26186133",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.922,
+  "start": 186.348,
+  "end": 194.27
+ },
+ {
+  "clip_id": "b2807613e088",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 9.04,
+  "start": 773.1500000000001,
+  "end": 782.1899999999999
+ },
+ {
+  "clip_id": "6fa4f686603c",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 8.18,
+  "start": 2725.85,
+  "end": 2734.03
+ },
+ {
+  "clip_id": "682c54288b1b",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 6.32,
+  "start": 1304.27,
+  "end": 1310.59
+ },
+ {
+  "clip_id": "b0efe9fc84e1",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 9.32,
+  "start": 422.01,
+  "end": 431.33
+ },
+ {
+  "clip_id": "eace3c85b656",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.04,
+  "start": 1800.07,
+  "end": 1807.11
+ },
+ {
+  "clip_id": "3bc79c05682e",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 6.7,
+  "start": 951.21,
+  "end": 957.91
+ },
+ {
+  "clip_id": "4d29c223979c",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 9.22,
+  "start": 585.9300000000001,
+  "end": 595.15
+ },
+ {
+  "clip_id": "82cb756aa5d4",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.68,
+  "start": 2377.1899999999996,
+  "end": 2384.8700000000003
+ },
+ {
+  "clip_id": "08f91fc9fb13",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 6.88,
+  "start": 38.150000000000006,
+  "end": 45.029999999999994
+ },
+ {
+  "clip_id": "f6afae543300",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 9.28,
+  "start": 180.08999999999997,
+  "end": 189.37
+ },
+ {
+  "clip_id": "e0d32fded889",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 9.66,
+  "start": 920.7700000000001,
+  "end": 930.43
+ },
+ {
+  "clip_id": "24b7055adb2a",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.48,
+  "start": 26.25,
+  "end": 33.73
+ },
+ {
+  "clip_id": "16d9e0149159",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 7.62,
+  "start": 611.0300000000001,
+  "end": 618.65
+ },
+ {
+  "clip_id": "2ddec98940d6",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.96,
+  "start": 2529.31,
+  "end": 2537.27
+ },
+ {
+  "clip_id": "fc06449ca649",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.06,
+  "start": 550.69,
+  "end": 557.75
+ },
+ {
+  "clip_id": "9703877b1ad6",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 9.18,
+  "start": 576.85,
+  "end": 586.03
+ },
+ {
+  "clip_id": "0f3c4a8cbbb8",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 9.48,
+  "start": 540.0300000000001,
+  "end": 549.51
+ },
+ {
+  "clip_id": "91f35e34a8da",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.76,
+  "start": 44.93,
+  "end": 52.69
+ },
+ {
+  "clip_id": "3284de1dee5f",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 7.08,
+  "start": 260.93,
+  "end": 268.01
+ },
+ {
+  "clip_id": "8bbcf0778ab6",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 9.54,
+  "start": 605.95,
+  "end": 615.49
+ },
+ {
+  "clip_id": "4573c532b389",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 7.04,
+  "start": 1283.41,
+  "end": 1290.45
+ },
+ {
+  "clip_id": "5e2aca1a8b50",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 9.46,
+  "start": 567.49,
+  "end": 576.9499999999999
+ },
+ {
+  "clip_id": "d63bebda29db",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 6.86,
+  "start": 2006.1100000000001,
+  "end": 2012.97
+ },
+ {
+  "clip_id": "8a35e2c41ca1",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 9.04,
+  "start": 1137.43,
+  "end": 1146.47
+ },
+ {
+  "clip_id": "418b39937efe",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 6.536,
+  "start": 376.394,
+  "end": 382.93
+ },
+ {
+  "clip_id": "9c5e4e15d60f",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.68,
+  "start": 1267.23,
+  "end": 1274.9099999999999
+ },
+ {
+  "clip_id": "7e9dd9c726a0",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 6.8,
+  "start": 601.69,
+  "end": 608.49
+ },
+ {
+  "clip_id": "c3333be78841",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 6.14,
+  "start": 238.04999999999998,
+  "end": 244.19
+ },
+ {
+  "clip_id": "dad9afadb542",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.58,
+  "start": 1315.01,
+  "end": 1322.59
+ },
+ {
+  "clip_id": "ac1b8889a869",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 8.84,
+  "start": 435.90999999999997,
+  "end": 444.75
+ },
+ {
+  "clip_id": "870172eb1765",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 9.04,
+  "start": 756.8900000000001,
+  "end": 765.93
+ },
+ {
+  "clip_id": "d2a5759c3ad3",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 6.98,
+  "start": 22.009999999999998,
+  "end": 28.990000000000002
+ },
+ {
+  "clip_id": "4d865a5c571e",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 8.52,
+  "start": 419.55,
+  "end": 428.07
+ },
+ {
+  "clip_id": "f97be4d502a9",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "aezzS7cJP-o",
+  "generator": "",
+  "duration": 7.16,
+  "start": 63.510000000000005,
+  "end": 70.67
+ },
+ {
+  "clip_id": "93fb6700b351",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 8.12,
+  "start": 1452.41,
+  "end": 1460.53
+ },
+ {
+  "clip_id": "e2ae3e019dc1",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "dQi3MX7ato8",
+  "generator": "",
+  "duration": 6.96,
+  "start": 387.67,
+  "end": 394.63
+ },
+ {
+  "clip_id": "0d9825522fa8",
+  "label": "real",
+  "speaker": "spk01",
+  "video_id": "n29ZsD4C0HE",
+  "generator": "",
+  "duration": 7.46,
+  "start": 39.03,
+  "end": 46.489999999999995
+ },
+ {
+  "clip_id": "5714d7230b25",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 9.1,
+  "start": 1321.95,
+  "end": 1331.05
+ },
+ {
+  "clip_id": "8b831004a11d",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 7.493,
+  "start": 1820.337,
+  "end": 1827.83
+ },
+ {
+  "clip_id": "7c210dcabac8",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 8.36,
+  "start": 68.43,
+  "end": 76.78999999999999
+ },
+ {
+  "clip_id": "0c1501c82995",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 8.2,
+  "start": 436.72999999999996,
+  "end": 444.93
+ },
+ {
+  "clip_id": "d3ff8e4c3a42",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 7.4,
+  "start": 1693.73,
+  "end": 1701.1299999999999
+ },
+ {
+  "clip_id": "e523627c9d09",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 7.04,
+  "start": 33.290000000000006,
+  "end": 40.33
+ },
+ {
+  "clip_id": "d3e48d1c22ed",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 6.28,
+  "start": 1459.65,
+  "end": 1465.93
+ },
+ {
+  "clip_id": "57e5993e26a2",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 6.6,
+  "start": 32.910000000000004,
+  "end": 39.51
+ },
+ {
+  "clip_id": "d3e8d9431329",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 6.455,
+  "start": 1703.545,
+  "end": 1710.0
+ },
+ {
+  "clip_id": "1b177423b37a",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 7.16,
+  "start": 1294.49,
+  "end": 1301.6499999999999
+ },
+ {
+  "clip_id": "cd19aa462e7e",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 9.007,
+  "start": 218.123,
+  "end": 227.13000000000002
+ },
+ {
+  "clip_id": "db5d03b719c0",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 6.74,
+  "start": 740.8900000000001,
+  "end": 747.63
+ },
+ {
+  "clip_id": "fd27ea400a8d",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 8.62,
+  "start": 216.58999999999997,
+  "end": 225.21
+ },
+ {
+  "clip_id": "da78b6db4ad5",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 7.9,
+  "start": 1800.05,
+  "end": 1807.95
+ },
+ {
+  "clip_id": "62c696e2a983",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 6.24,
+  "start": 1449.93,
+  "end": 1456.1699999999998
+ },
+ {
+  "clip_id": "a073e3c9642b",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 8.08,
+  "start": 922.8100000000001,
+  "end": 930.89
+ },
+ {
+  "clip_id": "a21b8853f11e",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 8.36,
+  "start": 203.70999999999998,
+  "end": 212.07000000000002
+ },
+ {
+  "clip_id": "a32ed8436152",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 8.46,
+  "start": 1450.6100000000001,
+  "end": 1459.07
+ },
+ {
+  "clip_id": "7726b56c0349",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 6.06,
+  "start": 1081.67,
+  "end": 1087.73
+ },
+ {
+  "clip_id": "1a856b698ed9",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 7.7,
+  "start": 25.31,
+  "end": 33.01
+ },
+ {
+  "clip_id": "3e5b1fd381dd",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 8.74,
+  "start": 1637.81,
+  "end": 1646.55
+ },
+ {
+  "clip_id": "5baded31a833",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 8.72,
+  "start": 198.79,
+  "end": 207.51000000000002
+ },
+ {
+  "clip_id": "84113b737770",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 8.22,
+  "start": 955.09,
+  "end": 963.31
+ },
+ {
+  "clip_id": "ac09384f8630",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 9.18,
+  "start": 416.89,
+  "end": 426.07
+ },
+ {
+  "clip_id": "a23642f8e662",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 6.98,
+  "start": 1510.99,
+  "end": 1517.97
+ },
+ {
+  "clip_id": "3279f1f8ba5c",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 6.96,
+  "start": 21.95,
+  "end": 28.91
+ },
+ {
+  "clip_id": "929c5b2d2f36",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 6.7,
+  "start": 1130.21,
+  "end": 1136.9099999999999
+ },
+ {
+  "clip_id": "0fea7d5d7374",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 7.116,
+  "start": 733.874,
+  "end": 740.99
+ },
+ {
+  "clip_id": "5428174f3519",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 6.5,
+  "start": 1653.95,
+  "end": 1660.45
+ },
+ {
+  "clip_id": "62d744591b04",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 9.18,
+  "start": 750.37,
+  "end": 759.55
+ },
+ {
+  "clip_id": "d3dafbd371a2",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 8.08,
+  "start": 29.41,
+  "end": 37.489999999999995
+ },
+ {
+  "clip_id": "a6e033309fbe",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 7.66,
+  "start": 957.35,
+  "end": 965.01
+ },
+ {
+  "clip_id": "86ac7b703f26",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 6.2,
+  "start": 63.910000000000004,
+  "end": 70.11
+ },
+ {
+  "clip_id": "d17a8ff276ea",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 6.76,
+  "start": 1325.19,
+  "end": 1331.95
+ },
+ {
+  "clip_id": "fa93b8e391e7",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 7.02,
+  "start": 61.510000000000005,
+  "end": 68.53
+ },
+ {
+  "clip_id": "72098eb9c9a8",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 6.54,
+  "start": 978.0500000000001,
+  "end": 984.5899999999999
+ },
+ {
+  "clip_id": "ed98d1aaf7e9",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 9.555,
+  "start": 1122.995,
+  "end": 1132.55
+ },
+ {
+  "clip_id": "bb46d7cbab3d",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 6.04,
+  "start": 549.61,
+  "end": 555.65
+ },
+ {
+  "clip_id": "eb34abf55562",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 7.26,
+  "start": 553.0300000000001,
+  "end": 560.29
+ },
+ {
+  "clip_id": "7a49f0a8dc79",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 7.46,
+  "start": 425.96999999999997,
+  "end": 433.43
+ },
+ {
+  "clip_id": "31a7c6cb5bcd",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 6.36,
+  "start": 1481.31,
+  "end": 1487.6699999999998
+ },
+ {
+  "clip_id": "5118c2190c4f",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 8.6,
+  "start": 52.650000000000006,
+  "end": 61.25
+ },
+ {
+  "clip_id": "8729ed02f90c",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 6.968,
+  "start": 390.282,
+  "end": 397.25
+ },
+ {
+  "clip_id": "7552775b6aee",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 6.62,
+  "start": 199.08999999999997,
+  "end": 205.71
+ },
+ {
+  "clip_id": "54383c952650",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 7.56,
+  "start": 1670.05,
+  "end": 1677.61
+ },
+ {
+  "clip_id": "8fba7df70e68",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 6.82,
+  "start": 262.89,
+  "end": 269.71000000000004
+ },
+ {
+  "clip_id": "6ebe1eb77afd",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 8.6,
+  "start": 1156.77,
+  "end": 1165.37
+ },
+ {
+  "clip_id": "2d9bf078bb8f",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 6.42,
+  "start": 1343.41,
+  "end": 1349.83
+ },
+ {
+  "clip_id": "49d9ffc2dbe0",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 7.42,
+  "start": 244.81,
+  "end": 252.23000000000002
+ },
+ {
+  "clip_id": "27b9ad9230e1",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 9.36,
+  "start": 920.01,
+  "end": 929.37
+ },
+ {
+  "clip_id": "4d2312632ca3",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 6.3,
+  "start": 546.57,
+  "end": 552.87
+ },
+ {
+  "clip_id": "bf6ec3d10d82",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 8.2,
+  "start": 722.37,
+  "end": 730.5699999999999
+ },
+ {
+  "clip_id": "4f5c3bcf0f4b",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 7.98,
+  "start": 1146.21,
+  "end": 1154.19
+ },
+ {
+  "clip_id": "fefab4675471",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 7.18,
+  "start": 939.73,
+  "end": 946.91
+ },
+ {
+  "clip_id": "88db5f31df11",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 7.93,
+  "start": 46.45,
+  "end": 54.61
+ },
+ {
+  "clip_id": "72536760c175",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 9.277,
+  "start": 1304.013,
+  "end": 1313.29
+ },
+ {
+  "clip_id": "077d40c02573",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 8.48,
+  "start": 70.01,
+  "end": 78.49
+ },
+ {
+  "clip_id": "fc1bf6c0282d",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 8.0,
+  "start": 557.63,
+  "end": 565.63
+ },
+ {
+  "clip_id": "3b87ba993836",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 7.04,
+  "start": 1123.27,
+  "end": 1130.31
+ },
+ {
+  "clip_id": "c0330cdecd3e",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 8.02,
+  "start": 234.89,
+  "end": 242.91000000000003
+ },
+ {
+  "clip_id": "34a50f8379cb",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 9.4,
+  "start": 31.509999999999998,
+  "end": 40.91
+ },
+ {
+  "clip_id": "fa98c715511b",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 7.34,
+  "start": 1301.55,
+  "end": 1308.8899999999999
+ },
+ {
+  "clip_id": "2fbb665bc2cd",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 9.02,
+  "start": 20.49,
+  "end": 29.51
+ },
+ {
+  "clip_id": "e97374f65d2d",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 6.96,
+  "start": 563.95,
+  "end": 570.91
+ },
+ {
+  "clip_id": "f510dd2b0be2",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 6.758,
+  "start": 587.332,
+  "end": 594.0899999999999
+ },
+ {
+  "clip_id": "45a50174d052",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 7.02,
+  "start": 1149.29,
+  "end": 1156.31
+ },
+ {
+  "clip_id": "cdbc6d77e8db",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 9.16,
+  "start": 37.39,
+  "end": 46.55
+ },
+ {
+  "clip_id": "1ae71f74776d",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 6.9,
+  "start": 1440.3300000000002,
+  "end": 1447.23
+ },
+ {
+  "clip_id": "5285c9a7af5b",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 9.26,
+  "start": 778.0300000000001,
+  "end": 787.29
+ },
+ {
+  "clip_id": "4926a0323433",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 7.58,
+  "start": 241.10999999999999,
+  "end": 248.69
+ },
+ {
+  "clip_id": "6a3c7d3dc0d4",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 7.28,
+  "start": 1342.69,
+  "end": 1349.97
+ },
+ {
+  "clip_id": "a3c199b8abd4",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 6.919,
+  "start": 368.311,
+  "end": 375.23
+ },
+ {
+  "clip_id": "c4ade1dd2eb2",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 9.246,
+  "start": 1156.964,
+  "end": 1166.21
+ },
+ {
+  "clip_id": "e7f17b2ee3e2",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 6.48,
+  "start": 46.27,
+  "end": 52.75
+ },
+ {
+  "clip_id": "9bf14b44b055",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 8.32,
+  "start": 908.4300000000001,
+  "end": 916.75
+ },
+ {
+  "clip_id": "5f721acfadea",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 7.34,
+  "start": 915.57,
+  "end": 922.91
+ },
+ {
+  "clip_id": "830ce74534a5",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 7.35,
+  "start": 1279.24,
+  "end": 1286.59
+ },
+ {
+  "clip_id": "e48f04e86ddb",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 8.74,
+  "start": 187.60999999999999,
+  "end": 196.35000000000002
+ },
+ {
+  "clip_id": "d4dd6de4dc0c",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 6.318,
+  "start": 201.772,
+  "end": 208.09
+ },
+ {
+  "clip_id": "10302cabcf0c",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 8.798,
+  "start": 779.572,
+  "end": 788.37
+ },
+ {
+  "clip_id": "a1fbfa381142",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 7.12,
+  "start": 385.65,
+  "end": 392.77000000000004
+ },
+ {
+  "clip_id": "71d237098010",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 6.193,
+  "start": 1465.237,
+  "end": 1471.43
+ },
+ {
+  "clip_id": "74bb01378362",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 8.66,
+  "start": 577.59,
+  "end": 586.25
+ },
+ {
+  "clip_id": "b49b051f99c3",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 7.26,
+  "start": 932.11,
+  "end": 939.37
+ },
+ {
+  "clip_id": "1fed670d5512",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 6.44,
+  "start": 561.6700000000001,
+  "end": 568.1099999999999
+ },
+ {
+  "clip_id": "836e360b23ea",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 6.82,
+  "start": 1641.53,
+  "end": 1648.35
+ },
+ {
+  "clip_id": "9225f18efecf",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 8.28,
+  "start": 900.25,
+  "end": 908.53
+ },
+ {
+  "clip_id": "93b26941678b",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 7.88,
+  "start": 1290.1100000000001,
+  "end": 1297.99
+ },
+ {
+  "clip_id": "b1db4ed7030d",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 6.534,
+  "start": 1455.196,
+  "end": 1461.73
+ },
+ {
+  "clip_id": "cd2e862cc808",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 7.197,
+  "start": 1631.573,
+  "end": 1638.77
+ },
+ {
+  "clip_id": "5af4521d1117",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 8.12,
+  "start": 1148.75,
+  "end": 1156.87
+ },
+ {
+  "clip_id": "ca7cca6300c5",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 7.51,
+  "start": 360.0,
+  "end": 367.51
+ },
+ {
+  "clip_id": "3b4f25347e6a",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 6.56,
+  "start": 57.45,
+  "end": 64.01
+ },
+ {
+  "clip_id": "f4be5c9eb06d",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 8.36,
+  "start": 1331.8500000000001,
+  "end": 1340.21
+ },
+ {
+  "clip_id": "471e24b6b0f8",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 6.42,
+  "start": 980.7900000000001,
+  "end": 987.2099999999999
+ },
+ {
+  "clip_id": "46fd09e73c8f",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 6.9,
+  "start": 253.23,
+  "end": 260.13
+ },
+ {
+  "clip_id": "5ff471f8c8c1",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 6.32,
+  "start": 431.25,
+  "end": 437.57
+ },
+ {
+  "clip_id": "802926f28043",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 7.64,
+  "start": 233.57,
+  "end": 241.21
+ },
+ {
+  "clip_id": "9f549edde070",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 6.76,
+  "start": 739.61,
+  "end": 746.37
+ },
+ {
+  "clip_id": "8f6c2ca897ef",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 8.46,
+  "start": 187.82999999999998,
+  "end": 196.29000000000002
+ },
+ {
+  "clip_id": "e41b89969be7",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 6.938,
+  "start": 729.352,
+  "end": 736.29
+ },
+ {
+  "clip_id": "6e3bf48aefe7",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 8.64,
+  "start": 1133.0900000000001,
+  "end": 1141.73
+ },
+ {
+  "clip_id": "8f3ce9015916",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 9.4,
+  "start": 586.1500000000001,
+  "end": 595.55
+ },
+ {
+  "clip_id": "039e817643bd",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 6.16,
+  "start": 1260.07,
+  "end": 1266.23
+ },
+ {
+  "clip_id": "603ce68cd2c4",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 8.38,
+  "start": 1313.67,
+  "end": 1322.05
+ },
+ {
+  "clip_id": "f4a9e0e642d5",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 6.58,
+  "start": 722.6500000000001,
+  "end": 729.2299999999999
+ },
+ {
+  "clip_id": "ef7fae1f8174",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 9.0,
+  "start": 943.63,
+  "end": 952.63
+ },
+ {
+  "clip_id": "107fd9ba6e15",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 8.38,
+  "start": 1119.81,
+  "end": 1128.19
+ },
+ {
+  "clip_id": "97d5083f0934",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 7.858,
+  "start": 1103.352,
+  "end": 1111.21
+ },
+ {
+  "clip_id": "e24e2279761e",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 6.8,
+  "start": 1505.75,
+  "end": 1512.55
+ },
+ {
+  "clip_id": "ac7edf822174",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 6.52,
+  "start": 1270.19,
+  "end": 1276.71
+ },
+ {
+  "clip_id": "454e12839669",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 6.96,
+  "start": 768.2700000000001,
+  "end": 775.2299999999999
+ },
+ {
+  "clip_id": "b38f430c28b6",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 7.0,
+  "start": 977.13,
+  "end": 984.13
+ },
+ {
+  "clip_id": "733cb1dccb6b",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 9.14,
+  "start": 207.41,
+  "end": 216.55
+ },
+ {
+  "clip_id": "4385cde1b73b",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 6.318,
+  "start": 1330.152,
+  "end": 1336.47
+ },
+ {
+  "clip_id": "09cae403854b",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 6.14,
+  "start": 60.31,
+  "end": 66.45
+ },
+ {
+  "clip_id": "b69f5b50214a",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 7.176,
+  "start": 1462.874,
+  "end": 1470.05
+ },
+ {
+  "clip_id": "43e42be6e26e",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 8.3,
+  "start": 1340.1100000000001,
+  "end": 1348.4099999999999
+ },
+ {
+  "clip_id": "4b88da2c0726",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 6.42,
+  "start": 1336.3700000000001,
+  "end": 1342.79
+ },
+ {
+  "clip_id": "09daaec64bf7",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 6.86,
+  "start": 756.25,
+  "end": 763.1099999999999
+ },
+ {
+  "clip_id": "0a9309f59447",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 9.72,
+  "start": 1080.49,
+  "end": 1090.21
+ },
+ {
+  "clip_id": "8450f38549a6",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 9.04,
+  "start": 581.85,
+  "end": 590.89
+ },
+ {
+  "clip_id": "9b916211120f",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 8.32,
+  "start": 425.57,
+  "end": 433.89
+ },
+ {
+  "clip_id": "822ce1e8d9b9",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 8.9,
+  "start": 1330.71,
+  "end": 1339.61
+ },
+ {
+  "clip_id": "c109a1cf911d",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 9.18,
+  "start": 1260.21,
+  "end": 1269.3899999999999
+ },
+ {
+  "clip_id": "d83e0db8a0d8",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 8.62,
+  "start": 800.9300000000001,
+  "end": 809.55
+ },
+ {
+  "clip_id": "c37a1091a359",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 6.52,
+  "start": 188.75,
+  "end": 195.27
+ },
+ {
+  "clip_id": "80b6250b4879",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 9.095,
+  "start": 594.655,
+  "end": 603.75
+ },
+ {
+  "clip_id": "02cb4b92565f",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 8.26,
+  "start": 963.45,
+  "end": 971.7099999999999
+ },
+ {
+  "clip_id": "f0ca4d185fe2",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 7.56,
+  "start": 1121.5900000000001,
+  "end": 1129.1499999999999
+ },
+ {
+  "clip_id": "5295cece84e3",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "g9s7nKL0FrY",
+  "generator": "",
+  "duration": 8.96,
+  "start": 967.3900000000001,
+  "end": 976.3499999999999
+ },
+ {
+  "clip_id": "6d58f3de335c",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 7.003,
+  "start": 1143.127,
+  "end": 1150.1299999999999
+ },
+ {
+  "clip_id": "dbce855663b1",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 7.437,
+  "start": 7.793,
+  "end": 15.23
+ },
+ {
+  "clip_id": "8c049e366469",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 9.68,
+  "start": 409.59,
+  "end": 419.27000000000004
+ },
+ {
+  "clip_id": "86b225afa89f",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 6.36,
+  "start": 967.69,
+  "end": 974.05
+ },
+ {
+  "clip_id": "560a6e54fa8b",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 6.88,
+  "start": 900.49,
+  "end": 907.37
+ },
+ {
+  "clip_id": "76f7590771e0",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 7.78,
+  "start": 540.2700000000001,
+  "end": 548.05
+ },
+ {
+  "clip_id": "a6f59ce80f73",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "XpPzE1_kqTo",
+  "generator": "",
+  "duration": 7.46,
+  "start": 381.63,
+  "end": 389.09000000000003
+ },
+ {
+  "clip_id": "e68576b0b646",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "Z5t7EmrrGs4",
+  "generator": "",
+  "duration": 8.12,
+  "start": 377.63,
+  "end": 385.75
+ },
+ {
+  "clip_id": "1334e32d2fa9",
+  "label": "real",
+  "speaker": "spk02",
+  "video_id": "U3Q4U31kGtA",
+  "generator": "",
+  "duration": 6.52,
+  "start": 729.13,
+  "end": 735.65
+ },
+ {
+  "clip_id": "cf5ed4766e92",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.88,
+  "start": 400.17,
+  "end": 409.05
+ },
+ {
+  "clip_id": "5bb6cfc104b0",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 7.5,
+  "start": 68.19,
+  "end": 75.69
+ },
+ {
+  "clip_id": "6cef6796fbe0",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.18,
+  "start": 2015.1100000000001,
+  "end": 2023.29
+ },
+ {
+  "clip_id": "454f398536f1",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.38,
+  "start": 417.27,
+  "end": 425.65000000000003
+ },
+ {
+  "clip_id": "cc38215c2a99",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.34,
+  "start": 598.6700000000001,
+  "end": 608.01
+ },
+ {
+  "clip_id": "771700f46136",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.66,
+  "start": 955.69,
+  "end": 962.3499999999999
+ },
+ {
+  "clip_id": "97bf094ad22e",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.18,
+  "start": 615.95,
+  "end": 625.13
+ },
+ {
+  "clip_id": "b80a1b2509d1",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 7.435,
+  "start": 2726.035,
+  "end": 2733.4700000000003
+ },
+ {
+  "clip_id": "8897dd77e8dd",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.397,
+  "start": 721.893,
+  "end": 728.29
+ },
+ {
+  "clip_id": "a6cbb473fdb1",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.58,
+  "start": 32.45,
+  "end": 39.029999999999994
+ },
+ {
+  "clip_id": "29901fb51974",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.86,
+  "start": 728.19,
+  "end": 735.05
+ },
+ {
+  "clip_id": "332bc0631767",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 7.52,
+  "start": 608.47,
+  "end": 615.99
+ },
+ {
+  "clip_id": "3bdf847ac0f5",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.26,
+  "start": 438.87,
+  "end": 447.13
+ },
+ {
+  "clip_id": "5067884e3125",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 7.86,
+  "start": 1156.43,
+  "end": 1164.29
+ },
+ {
+  "clip_id": "69d9ece61f71",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.54,
+  "start": 1639.75,
+  "end": 1649.29
+ },
+ {
+  "clip_id": "7a6b4681a5d8",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 7.1,
+  "start": 1461.55,
+  "end": 1468.6499999999999
+ },
+ {
+  "clip_id": "508fbe42c498",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.74,
+  "start": 1846.97,
+  "end": 1855.71
+ },
+ {
+  "clip_id": "a90fafe19b0c",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 9.34,
+  "start": 565.7900000000001,
+  "end": 575.13
+ },
+ {
+  "clip_id": "177559652e61",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.46,
+  "start": 1694.55,
+  "end": 1704.01
+ },
+ {
+  "clip_id": "2408a13e91ef",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 9.0,
+  "start": 2040.55,
+  "end": 2049.55
+ },
+ {
+  "clip_id": "30940deed46d",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.32,
+  "start": 2239.5699999999997,
+  "end": 2247.8900000000003
+ },
+ {
+  "clip_id": "8546709f6aae",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.8,
+  "start": 2733.41,
+  "end": 2740.21
+ },
+ {
+  "clip_id": "cc12b325b845",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.74,
+  "start": 2178.45,
+  "end": 2185.19
+ },
+ {
+  "clip_id": "7f5b9734ca0d",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.36,
+  "start": 1324.23,
+  "end": 1332.59
+ },
+ {
+  "clip_id": "2ddf0b6c3e91",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.94,
+  "start": 2223.93,
+  "end": 2232.8700000000003
+ },
+ {
+  "clip_id": "76a99c353f39",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 9.68,
+  "start": 2190.6299999999997,
+  "end": 2200.3100000000004
+ },
+ {
+  "clip_id": "1d5c813a9d50",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.66,
+  "start": 1150.01,
+  "end": 1157.6699999999998
+ },
+ {
+  "clip_id": "deb42359a70a",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 7.56,
+  "start": 186.32999999999998,
+  "end": 193.89000000000001
+ },
+ {
+  "clip_id": "608653698260",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.26,
+  "start": 1330.69,
+  "end": 1336.95
+ },
+ {
+  "clip_id": "fdcbe6bc5252",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.72,
+  "start": 1149.81,
+  "end": 1156.53
+ },
+ {
+  "clip_id": "2c1b0fcf1ac5",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.5,
+  "start": 2573.27,
+  "end": 2580.77
+ },
+ {
+  "clip_id": "fb3d9405a11b",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.509,
+  "start": 1812.541,
+  "end": 1821.05
+ },
+ {
+  "clip_id": "f1e57857cae3",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.78,
+  "start": 360.77,
+  "end": 368.55
+ },
+ {
+  "clip_id": "39e21857cc4f",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.43,
+  "start": 180.0,
+  "end": 186.43
+ },
+ {
+  "clip_id": "82622e9e9e11",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.94,
+  "start": 432.03,
+  "end": 438.97
+ },
+ {
+  "clip_id": "23dadd1f3ff4",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.52,
+  "start": 2538.77,
+  "end": 2547.29
+ },
+ {
+  "clip_id": "2c10fb7cc5a1",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.12,
+  "start": 1081.03,
+  "end": 1090.1499999999999
+ },
+ {
+  "clip_id": "cc5381b8980f",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.7,
+  "start": 761.4300000000001,
+  "end": 768.13
+ },
+ {
+  "clip_id": "cb2641a39ba1",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.7,
+  "start": 607.9100000000001,
+  "end": 615.6099999999999
+ },
+ {
+  "clip_id": "ec25e6a669ca",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 7.08,
+  "start": 551.01,
+  "end": 558.0899999999999
+ },
+ {
+  "clip_id": "68cc09e97dbc",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.72,
+  "start": 1118.71,
+  "end": 1126.43
+ },
+ {
+  "clip_id": "c307a516bb38",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.96,
+  "start": 557.99,
+  "end": 564.9499999999999
+ },
+ {
+  "clip_id": "e425fbaf0b3f",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.72,
+  "start": 1142.39,
+  "end": 1150.11
+ },
+ {
+  "clip_id": "5e8ab0c1c87f",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 9.537,
+  "start": 1656.633,
+  "end": 1666.1699999999998
+ },
+ {
+  "clip_id": "5d249ade26f2",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.38,
+  "start": 930.19,
+  "end": 936.5699999999999
+ },
+ {
+  "clip_id": "b76b8370ad71",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.24,
+  "start": 2574.71,
+  "end": 2582.9500000000003
+ },
+ {
+  "clip_id": "d02125ac12ae",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.24,
+  "start": 1323.55,
+  "end": 1330.79
+ },
+ {
+  "clip_id": "0aaaf30c2949",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.819,
+  "start": 1623.5900000000001,
+  "end": 1630.409
+ },
+ {
+  "clip_id": "08d4739baa47",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.94,
+  "start": 962.9300000000001,
+  "end": 972.87
+ },
+ {
+  "clip_id": "7759bd646de6",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.92,
+  "start": 720.33,
+  "end": 727.25
+ },
+ {
+  "clip_id": "52a72d0603bb",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.8,
+  "start": 1680.05,
+  "end": 1686.85
+ },
+ {
+  "clip_id": "ed5cf294d782",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.16,
+  "start": 215.31,
+  "end": 223.47
+ },
+ {
+  "clip_id": "dbcc1ea7d1b1",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.08,
+  "start": 745.83,
+  "end": 754.91
+ },
+ {
+  "clip_id": "2a9cd4738f8a",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 7.4,
+  "start": 768.0300000000001,
+  "end": 775.43
+ },
+ {
+  "clip_id": "03d95e3803bb",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.707,
+  "start": 1305.903,
+  "end": 1314.61
+ },
+ {
+  "clip_id": "e30fc2d69730",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.53,
+  "start": 2781.47,
+  "end": 2790.0
+ },
+ {
+  "clip_id": "2bbc7c97f13d",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.6,
+  "start": 800.0300000000001,
+  "end": 808.63
+ },
+ {
+  "clip_id": "ab924b492482",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.48,
+  "start": 1647.93,
+  "end": 1654.4099999999999
+ },
+ {
+  "clip_id": "5e996b9a1db4",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.24,
+  "start": 1873.25,
+  "end": 1879.49
+ },
+ {
+  "clip_id": "7aee72b1ec16",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.48,
+  "start": 1825.8700000000001,
+  "end": 1834.35
+ },
+ {
+  "clip_id": "8ad214380921",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.4,
+  "start": 2039.49,
+  "end": 2048.8900000000003
+ },
+ {
+  "clip_id": "d750c085474c",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.96,
+  "start": 1131.25,
+  "end": 1140.21
+ },
+ {
+  "clip_id": "7fc3c00c7e83",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.58,
+  "start": 2007.63,
+  "end": 2015.21
+ },
+ {
+  "clip_id": "5106ce857818",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 9.74,
+  "start": 2049.45,
+  "end": 2059.19
+ },
+ {
+  "clip_id": "d0dcafe7cfec",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.76,
+  "start": 761.5300000000001,
+  "end": 768.29
+ },
+ {
+  "clip_id": "1a096261c50e",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.3,
+  "start": 1678.15,
+  "end": 1684.45
+ },
+ {
+  "clip_id": "30700a9dc18a",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.08,
+  "start": 768.19,
+  "end": 776.27
+ },
+ {
+  "clip_id": "41286fe7206d",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 7.96,
+  "start": 52.17,
+  "end": 60.129999999999995
+ },
+ {
+  "clip_id": "6d53d0aefc57",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.92,
+  "start": 914.01,
+  "end": 922.93
+ },
+ {
+  "clip_id": "68ebda894716",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 7.66,
+  "start": 1449.55,
+  "end": 1457.21
+ },
+ {
+  "clip_id": "be131a54e165",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.41,
+  "start": 2063.5899999999997,
+  "end": 2070.0
+ },
+ {
+  "clip_id": "9ec98ea8fd6b",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.997,
+  "start": 376.833,
+  "end": 383.83
+ },
+ {
+  "clip_id": "d127b675db11",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.1,
+  "start": 791.0300000000001,
+  "end": 800.13
+ },
+ {
+  "clip_id": "2dde493fe43b",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 7.6,
+  "start": 900.13,
+  "end": 907.7299999999999
+ },
+ {
+  "clip_id": "0883373939db",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.44,
+  "start": 2048.79,
+  "end": 2057.23
+ },
+ {
+  "clip_id": "5bece325ed14",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.28,
+  "start": 795.35,
+  "end": 803.63
+ },
+ {
+  "clip_id": "768367494b07",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.74,
+  "start": 982.1500000000001,
+  "end": 989.89
+ },
+ {
+  "clip_id": "ccd5ba7bc2a4",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.14,
+  "start": 1118.71,
+  "end": 1126.85
+ },
+ {
+  "clip_id": "1e7127b5d02a",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.86,
+  "start": 1673.29,
+  "end": 1680.1499999999999
+ },
+ {
+  "clip_id": "f099fc64547f",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.06,
+  "start": 543.0500000000001,
+  "end": 551.1099999999999
+ },
+ {
+  "clip_id": "7349157eb25e",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.69,
+  "start": 900.0,
+  "end": 906.6899999999999
+ },
+ {
+  "clip_id": "726ecf5f4a31",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.12,
+  "start": 1306.65,
+  "end": 1314.77
+ },
+ {
+  "clip_id": "fad4cb168dde",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.302,
+  "start": 256.328,
+  "end": 265.63
+ },
+ {
+  "clip_id": "c3b98fed87c2",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.56,
+  "start": 781.47,
+  "end": 788.03
+ },
+ {
+  "clip_id": "c9fb17dce599",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.08,
+  "start": 408.95,
+  "end": 418.03000000000003
+ },
+ {
+  "clip_id": "c24dbace25c2",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.26,
+  "start": 60.03,
+  "end": 68.28999999999999
+ },
+ {
+  "clip_id": "bdebc9cb3f58",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.3,
+  "start": 1467.21,
+  "end": 1475.51
+ },
+ {
+  "clip_id": "518fa19256c8",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.72,
+  "start": 2588.85,
+  "end": 2595.57
+ },
+ {
+  "clip_id": "8107f547e87d",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.465,
+  "start": 1496.725,
+  "end": 1506.19
+ },
+ {
+  "clip_id": "1c217310f3d4",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.5,
+  "start": 2884.81,
+  "end": 2893.3100000000004
+ },
+ {
+  "clip_id": "baebf879a3d0",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.24,
+  "start": 2717.1899999999996,
+  "end": 2724.4300000000003
+ },
+ {
+  "clip_id": "ade593447028",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 7.38,
+  "start": 754.1500000000001,
+  "end": 761.53
+ },
+ {
+  "clip_id": "2a69c6c89f74",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.76,
+  "start": 2596.6899999999996,
+  "end": 2604.4500000000003
+ },
+ {
+  "clip_id": "69a1c44104da",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 9.12,
+  "start": 1692.19,
+  "end": 1701.31
+ },
+ {
+  "clip_id": "2a626b7ddcaa",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.9,
+  "start": 2232.77,
+  "end": 2239.67
+ },
+ {
+  "clip_id": "392115bbcf2a",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.56,
+  "start": 2775.0099999999998,
+  "end": 2781.57
+ },
+ {
+  "clip_id": "1c681017200b",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.1,
+  "start": 906.59,
+  "end": 912.6899999999999
+ },
+ {
+  "clip_id": "97f657a53add",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.82,
+  "start": 2407.33,
+  "end": 2414.15
+ },
+ {
+  "clip_id": "643807fe2e6e",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.16,
+  "start": 2031.43,
+  "end": 2039.59
+ },
+ {
+  "clip_id": "31f63fd7fd17",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.88,
+  "start": 1684.3700000000001,
+  "end": 1691.25
+ },
+ {
+  "clip_id": "fd0af2e6d34e",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.84,
+  "start": 2580.6699999999996,
+  "end": 2588.51
+ },
+ {
+  "clip_id": "46305cd26667",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.68,
+  "start": 2758.91,
+  "end": 2767.59
+ },
+ {
+  "clip_id": "fd5aa9e8a522",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.04,
+  "start": 2526.91,
+  "end": 2534.9500000000003
+ },
+ {
+  "clip_id": "c0785660ef21",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.28,
+  "start": 1478.65,
+  "end": 1484.93
+ },
+ {
+  "clip_id": "54bd45fd42a0",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.0,
+  "start": 1266.3700000000001,
+  "end": 1273.37
+ },
+ {
+  "clip_id": "12b6f102d519",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 7.46,
+  "start": 2353.97,
+  "end": 2361.4300000000003
+ },
+ {
+  "clip_id": "ce3e7d0eaffb",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.68,
+  "start": 1656.79,
+  "end": 1664.47
+ },
+ {
+  "clip_id": "03069c1ae0c3",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 7.29,
+  "start": 2015.8,
+  "end": 2023.09
+ },
+ {
+  "clip_id": "5d54cd416c1f",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.7,
+  "start": 1157.57,
+  "end": 1165.27
+ },
+ {
+  "clip_id": "9e548ce8ec98",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.82,
+  "start": 615.8900000000001,
+  "end": 622.7099999999999
+ },
+ {
+  "clip_id": "db9984d0bc03",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.5,
+  "start": 1649.19,
+  "end": 1656.69
+ },
+ {
+  "clip_id": "25f6105ef7c5",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 9.782,
+  "start": 1855.488,
+  "end": 1865.27
+ },
+ {
+  "clip_id": "40aaa68cb5f9",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.82,
+  "start": 546.61,
+  "end": 554.43
+ },
+ {
+  "clip_id": "a790cc627619",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.94,
+  "start": 923.0500000000001,
+  "end": 929.99
+ },
+ {
+  "clip_id": "04cf65341efc",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.96,
+  "start": 2563.41,
+  "end": 2573.3700000000003
+ },
+ {
+  "clip_id": "84d84d8c026c",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.2,
+  "start": 933.1700000000001,
+  "end": 939.37
+ },
+ {
+  "clip_id": "a2dbfb9853c1",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.36,
+  "start": 954.6700000000001,
+  "end": 963.03
+ },
+ {
+  "clip_id": "ebb04a2f192b",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.84,
+  "start": 408.87,
+  "end": 415.71000000000004
+ },
+ {
+  "clip_id": "419a02723229",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.82,
+  "start": 2708.47,
+  "end": 2717.29
+ },
+ {
+  "clip_id": "d98c9d0e46d6",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.34,
+  "start": 1847.93,
+  "end": 1854.27
+ },
+ {
+  "clip_id": "bf31d7dc6487",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.68,
+  "start": 1134.81,
+  "end": 1142.49
+ },
+ {
+  "clip_id": "6e6e887ea59e",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 9.28,
+  "start": 2223.6699999999996,
+  "end": 2232.9500000000003
+ },
+ {
+  "clip_id": "e802f02560d5",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.32,
+  "start": 1824.15,
+  "end": 1831.47
+ },
+ {
+  "clip_id": "8f206b50d815",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.62,
+  "start": 425.55,
+  "end": 432.17
+ },
+ {
+  "clip_id": "c700c14195a5",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.48,
+  "start": 972.7700000000001,
+  "end": 982.25
+ },
+ {
+  "clip_id": "a1b7adfb4fd2",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.88,
+  "start": 2175.5099999999998,
+  "end": 2184.3900000000003
+ },
+ {
+  "clip_id": "65964638921c",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.54,
+  "start": 378.95,
+  "end": 387.49
+ },
+ {
+  "clip_id": "bede56c242fc",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 8.9,
+  "start": 599.6700000000001,
+  "end": 608.5699999999999
+ },
+ {
+  "clip_id": "7398fda324ee",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 7.36,
+  "start": 2185.0899999999997,
+  "end": 2192.4500000000003
+ },
+ {
+  "clip_id": "55df08f9feb7",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 9.32,
+  "start": 226.73,
+  "end": 236.05
+ },
+ {
+  "clip_id": "d58e179af40d",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.36,
+  "start": 1287.1100000000001,
+  "end": 1296.47
+ },
+ {
+  "clip_id": "f8cf2ffab5a5",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "m2aC8lAOQbg",
+  "generator": "",
+  "duration": 6.94,
+  "start": 2216.83,
+  "end": 2223.77
+ },
+ {
+  "clip_id": "fdb73c394142",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.54,
+  "start": 1855.6100000000001,
+  "end": 1865.1499999999999
+ },
+ {
+  "clip_id": "a09646c9934b",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 8.38,
+  "start": 2588.41,
+  "end": 2596.79
+ },
+ {
+  "clip_id": "dcf3edfae770",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.26,
+  "start": 241.29,
+  "end": 250.55
+ },
+ {
+  "clip_id": "16488ffde334",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.46,
+  "start": 1879.39,
+  "end": 1885.85
+ },
+ {
+  "clip_id": "20656b69ae24",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.0,
+  "start": 2161.5099999999998,
+  "end": 2170.51
+ },
+ {
+  "clip_id": "8c4cd6ccbce1",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.64,
+  "start": 776.1700000000001,
+  "end": 782.81
+ },
+ {
+  "clip_id": "4d93e26fac27",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 6.1,
+  "start": 195.75,
+  "end": 201.85000000000002
+ },
+ {
+  "clip_id": "f27fc10095ca",
+  "label": "real",
+  "speaker": "spk03",
+  "video_id": "CMNgTm49mYU",
+  "generator": "",
+  "duration": 9.0,
+  "start": 232.39,
+  "end": 241.39000000000001
+ }
+]

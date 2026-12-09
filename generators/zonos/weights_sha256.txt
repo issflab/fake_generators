@@ -1,0 +1,4 @@
+4ac68319d6b8c1b29b94b8801ca41a93a5fc458f4b1d4bbbe5045b2ee77efcf0  zonos/ckpt/Zonos-v0.1-transformer/model.safetensors
+6128ebff483a41422b0164d079a3773b0d8d82e64c4293d775994cbf8baf913a  zonos/hf_home/hub/models--descript--dac_44khz/snapshots/c1bc521685adf9cfe247bc39a5ca58917eda1ac4/model.safetensors
+383d4289dacaeac44386716ef15f7a1de6ff069d2a07ec1e933526eef5bd0084  zonos/hf_home/hub/models--Zyphra--Zonos-v0.1-speaker-embedding/snapshots/9fe3dbdc3c703a8cf7141b2d0f550f6d55f67260/ResNet293_SimAM_ASP_base_LDA-128.pt
+9f02677cd204f91e228f9ec344b7262749a9ab80b9848a7e0452e198d629a65d  zonos/hf_home/hub/models--Zyphra--Zonos-v0.1-speaker-embedding/snapshots/9fe3dbdc3c703a8cf7141b2d0f550f6d55f67260/ResNet293_SimAM_ASP_base.pt
